@@ -1,0 +1,46 @@
+.item li {
+    padding: 5px;
+}
+
+
+li:hover {
+    background-color: lightblue;
+    /*The hover is not working on li2*/
+}
+
+li:focus {
+    outline: 3px solid red;
+    /*This line is not working*/
+}
+
+
+li:first-child {
+    font-weight: bold;
+    font-size: larger;
+}
+
+li:last-child {
+    font-size: small;
+    color: yellowgreen;
+}
+
+li:nth-child(2) {
+    background-color: beige;
+}
+
+li::before {
+    content: "- ";
+}
+
+li::after {
+    content: " _";
+}
+
+
+li::first-letter {
+    font-size: 1.2rem;
+}
+
+li::first-line {
+    font-size: x-large;
+}

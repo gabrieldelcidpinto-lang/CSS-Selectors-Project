@@ -1,0 +1,11 @@
+.menu a {
+    color: rgb(190, 15, 15);
+}
+
+.menu > ul > li {
+    padding: 5px;
+}
+
+.menu li + li {
+    background-color: aquamarine;
+}
